@@ -83,7 +83,6 @@ Widget build(BuildContext context) {
                   ),
                 ),
                 SizedBox(height: 24),
-                // Контейнер для названия
                 Container(
                   width: double.infinity,
                   decoration: BoxDecoration(
@@ -125,7 +124,6 @@ Widget build(BuildContext context) {
                   ),
                 ),
                 SizedBox(height: 16),
-                // Контейнер для описания
                 Container(
                   width: double.infinity,
                   decoration: BoxDecoration(
@@ -172,7 +170,6 @@ Widget build(BuildContext context) {
             ),
           ),
         ),
-        // Оборачиваем нижнюю панель в SafeArea
         SafeArea(
           child: Container(
             width: double.infinity,

@@ -24,7 +24,7 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.blue,
       ),
       home: HomePage(
-        repository: NoteRepositoryImpl(_database), // передаем репозиторий
+        repository: NoteRepositoryImpl(_database),
       ),
     );
   }

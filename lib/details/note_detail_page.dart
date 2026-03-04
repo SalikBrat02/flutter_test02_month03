@@ -73,7 +73,6 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
         backgroundColor: Colors.white,
         foregroundColor: Colors.black,
         elevation: 0.5,
-        // Убираем actions, кнопка будет снизу
       ),
       body: Column(
         children: [
@@ -82,7 +81,6 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
               padding: EdgeInsets.all(16),
               child: Column(
                 children: [
-                  // Картинка (опционально, если нужна)
                   Container(
                     height: 150,
                     width: double.infinity,
@@ -95,7 +93,6 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
                     ),
                   ),
                   SizedBox(height: 24),
-                  // Контейнер для названия
                   Container(
                     width: double.infinity,
                     decoration: BoxDecoration(
@@ -137,7 +134,6 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
                     ),
                   ),
                   SizedBox(height: 16),
-                  // Контейнер для описания
                   Container(
                     width: double.infinity,
                     decoration: BoxDecoration(
@@ -184,7 +180,6 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
               ),
             ),
           ),
-          // Нижняя панель с кнопкой на всю ширину
           SafeArea(
             child: Container(
               width: double.infinity,
@@ -201,21 +196,21 @@ class _NoteDetailPageState extends State<NoteDetailPage> {
               ),
               child: ElevatedButton(
                 onPressed: _updateNote,
-                child: Text(
-                  'Сохранить изменения',
-                  style: TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.blue, // или Colors.black если хочешь как на фото
+                  backgroundColor: Colors.blue,
                   foregroundColor: Colors.white,
                   padding: EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
                   ),
                   minimumSize: Size(double.infinity, 50),
+                ),
+                child: Text(
+                  'Сохранить изменения',
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
             ),

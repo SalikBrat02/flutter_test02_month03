@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_1/database/app_database.dart';
 import 'package:flutter_application_1/database/note_repository.dart';
 import 'package:flutter_application_1/add/add_note_page.dart';
-import 'package:flutter_application_1/details/note_detail_page.dart'; // путь изменен
+import 'package:flutter_application_1/details/note_detail_page.dart';
 
 class HomePage extends StatefulWidget {
   final NoteRepository repository;
@@ -88,31 +88,29 @@ class _HomePageState extends State<HomePage> {
         title: Text(
           'Заметки',
           style: TextStyle(
-            fontSize: 28, // чуть больше как на фото
+            fontSize: 28,
             fontWeight: FontWeight.bold,
             color: Colors.black,
           ),
         ),
         centerTitle: false,
-        elevation: 0, // убираем стандартную тень
+        elevation: 0,
         backgroundColor: Colors.white,
         foregroundColor: Colors.black,
         bottom: PreferredSize(
-          preferredSize: Size.fromHeight(75),// увеличиваем высоту
+          preferredSize: Size.fromHeight(75),
           child: Column(
             children: [
-              // Черная полоска как на фото
               Container(
                 height: 1,
                 color: Colors.black,
               ),
-              // Поиск
               Container(
                 padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                 child: Container(
                   decoration: BoxDecoration(
                     color: Colors.grey.shade200,
-                    borderRadius: BorderRadius.circular(10), // менее круглые как на фото
+                    borderRadius: BorderRadius.circular(10),
                   ),
                   child: TextField(
                     controller: _searchController,
@@ -223,7 +221,6 @@ class _HomePageState extends State<HomePage> {
                     );
                   },
                 ),
-      // FAB делаем синим как стандартный
       floatingActionButton: FloatingActionButton(
         onPressed: () async {
           final result = await Navigator.push(
@@ -240,7 +237,7 @@ class _HomePageState extends State<HomePage> {
           }
         },
         child: Icon(Icons.add, color: Colors.white, ),
-        backgroundColor: Colors.blue, // синий цвет
+        backgroundColor: Colors.blue,
         shape: CircleBorder(),
       ),
     );

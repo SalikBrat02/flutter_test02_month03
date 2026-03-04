@@ -2,14 +2,13 @@
 
 import 'package:flutter_application_1/database/app_database.dart';
 
-import 'package:flutter_application_1/database/app_database.dart';
 
 abstract class NoteRepository {
   Future<List<Note>> getList();
-  Future<int> insertNote(NotesCompanion note);  // добавляем
-  Future<int> deleteNote(int id);               // добавляем
-  Future<int> updateNote(int id, NotesCompanion note); // если нужно
-  Future<int> updateStatus(int id, NotesCompanion note); // если нужно
+  Future<int> insertNote(NotesCompanion note);
+  Future<int> deleteNote(int id);
+  Future<int> updateNote(int id, NotesCompanion note);
+  Future<int> updateStatus(int id, NotesCompanion note);
 }
 
 class NoteRepositoryImpl implements NoteRepository {
